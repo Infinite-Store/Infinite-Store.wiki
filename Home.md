@@ -7,7 +7,7 @@ Join the [Infinite Store](https://discord.gg/infinitestore) Discord for updates 
 Download Infinite Store [here](https://github.com/Infinite-Store/Infinite-Store/wiki/Loadstring)
 
 ## Recommendation (important, read)
-We recommend you remove iy in your autoexecute and replace the loadstring with the infinite store [loadstring](https://github.com/Infinite-Store/Infinite-Store/wiki/Loadstring)
+We recommend you remove Infinite Yield from your auto execute folder (`autoexec`) and replace the loadstring with the Infinite Store [loadstring](https://github.com/Infinite-Store/Infinite-Store/wiki/Loadstring)
 
 ## Add Plugins to Infinite Store
 Learn how to add plugins to Infinite Store [here](https://github.com/Infinite-Store/Infinite-Store/wiki/Adding-to-Infinite-Store)
