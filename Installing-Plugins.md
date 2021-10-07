@@ -3,7 +3,7 @@ Get the loadstring of Infinite Store [here](https://github.com/Infinite-Store/In
 
 After executing Infinite Store, please click the `Plugins` tab. (Located on the left sidebar under the `Home` tab)
 
-Press the `Install` button on the far right of the plugin. (To uninstall, the button should say `Uninstall`)
+Press the `Install` button on the far right of the plugin.
 
 # Installing Plugins Without Infinite Store
 ## Windows
