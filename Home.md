@@ -1,7 +1,7 @@
 ## Discord
 Join the [Infinite Store](https://discord.gg/mVzBU7GTMy) Discord for updates and announcements.
 
-(If clicking the Infinite Store text brings up an invalid invite, please try [this](https://discord.gg/3GhNNxP7q4))
+(If clicking the Infinite Store text brings up an invalid invite, please try [this](https://discord.gg/RcuZnJdf3b))
 
 ## Download
 Download Infinite Store [here](https://github.com/Infinite-Store/Infinite-Store/wiki/Loadstring)
