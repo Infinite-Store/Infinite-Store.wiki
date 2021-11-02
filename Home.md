@@ -1,3 +1,6 @@
+## Not Impressed by Infinite Store?
+Well, check out our [youtube video](https://www.youtube.com/watch?v=LX9vGL-AxsI), it'll be sure to change your mind. https://www.youtube.com/watch?v=LX9vGL-AxsI
+
 ## Discord
 Join the [Infinite Store](https://discord.gg/mVzBU7GTMy) Discord for updates and announcements.
 
