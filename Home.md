@@ -2,9 +2,9 @@
 Well, check out our [youtube video](https://www.youtube.com/watch?v=LX9vGL-AxsI), it'll be sure to change your mind. https://www.youtube.com/watch?v=LX9vGL-AxsI
 
 ## Discord
-Join the [Infinite Store](https://discord.gg/mVzBU7GTMy) Discord for updates and announcements.
+Join the [Infinite Store](https://discord.gg/CfF6PCXf9A) Discord for updates and announcements.
 
-(If clicking the Infinite Store text brings up an invalid invite, please try [this](https://discord.gg/mVzBU7GTMy))
+(If clicking the Infinite Store text brings up an invalid invite, please try [this](https://discord.gg/CfF6PCXf9A))
 
 ## Download
 Download Infinite Store [here](https://github.com/Infinite-Store/Infinite-Store/wiki/Loadstring)
