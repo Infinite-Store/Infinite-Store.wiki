@@ -1,2 +1,1 @@
-# Creating Plugins
 Refer to the [official wiki](https://github.com/EdgeIY/infiniteyield/wiki/Adding-Commands-To-A-Plugin). Observing existing plugins and using [`example.iy`](https://raw.githubusercontent.com/Infinite-Store/Infinite-Store/main/plugins/example.iy) is a great way to get started.
