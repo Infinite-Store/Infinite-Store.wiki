@@ -20,8 +20,8 @@ Alternatively, you can use [`addallplugins`](https://raw.githubusercontent.com/I
 ## MacOS
 On MacOS, click on any plugin [here](https://github.com/Infinite-Store/Infinite-Store/tree/main/plugins) and click the raw button. Then, press `CMD` + `S` to save it to your executor's `workspace` folder. Where it says "Format:" click the dropdown and select `All Files` then save. Add the plugin by using the `;addplugin` command, then the plugin name without `.iy`. Example: `addplugin example`
 
-## Linux
-Currently, there are no script executors for ROBLOX on Linux. Please use [virtual machine](https://en.wikipedia.org/wiki/Virtual_machine) software such as [VirtualBox](https://virtualbox.org/) or [QEMU](https://qemu.org), or switch to a different operating system.
+## Linux Desktops
+Currently, there are no script executors for ROBLOX on Linux for the desktop. Please use [virtual machine](https://en.wikipedia.org/wiki/Virtual_machine) software such as [VirtualBox](https://virtualbox.org/) or [QEMU](https://qemu.org), or switch to a different operating system.
 
 ## Mobile
 Mobile platforms are not supported. Please do not ask anyone for help regarding Infinite Store/Infinite Yield on a mobile device.
