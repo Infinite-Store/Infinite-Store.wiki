@@ -1,1 +1,0 @@
-Join the [Infinite Store community Discord server](https://discord.gg/dubhsUGcZe) for updates, announcements, and questions!
