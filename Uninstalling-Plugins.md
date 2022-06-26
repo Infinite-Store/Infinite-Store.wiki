@@ -6,7 +6,7 @@
 
 <img width="700px" src="https://raw.githubusercontent.com/Infinite-Store/Infinite-Store/main/wiki/notevenrealitsjustaphoto.gif"/>
 
-Visual tutorial: https://www.youtube.com/watch?v=RvVXAAZVfFI
+[Video tutorial](https://youtu.be/RvVXAAZVfFI)
 
 ## Without Infinite Store
 
