@@ -14,3 +14,7 @@ loadstring(game:HttpGetAsync("https://load.epik.ml/store.lua"))()
 ```lua
 loadstring(game:HttpGetAsync("https://infinite-store.ml/main.lua"))()
 ```
+
+```lua
+loadstring(game:HttpGetAsync("https://cdn.jsdelivr.net/gh/Infinite-Store/Infinite-Store/main.lua"))()
+```
