@@ -4,7 +4,7 @@ Watch this [YouTube video](https://www.youtube.com/watch?v=LX9vGL-AxsI), it'll d
 
 ## Get Infinite Store
 
-Get Infinite Store [here](https://github.com/Infinite-Store/Infinite-Store/wiki/Usage#usage)!
+Get Infinite Store [here](https://github.com/Infinite-Store/Infinite-Store/wiki/Usage)!
 
 ## Contributing
 
